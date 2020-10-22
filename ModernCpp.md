@@ -1,4 +1,3 @@
-# Modern C++
 What is meant by *modern C++*?
 
 ## C++ 11
